@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">استوديو الألوان</string>
+    <string name="nav_studio">الاستوديو</string>
+    <string name="nav_preview">المعاينة</string>
+    <string name="nav_library">المكتبة والتصدير</string>
+
+    <string name="mode_system">تلقائي</string>
+    <string name="mode_light">فاتح</string>
+    <string name="mode_dark">داكن</string>
+
+    <string name="palette_editing_light">تعديل لوحة النهار</string>
+    <string name="palette_editing_dark">تعديل لوحة الليل</string>
+
+    <string name="studio_title">استوديو تصميم الثيم</string>
+    <string name="studio_subtitle">تحكم كامل بألوان الواجهة والوضع الداكن</string>
+    <string name="seed_harmony_title">توليد متناغم من لون واحد</string>
+    <string name="sync_opposite_mode">توليد الوضع المقابل تلقائياً</string>
+    <string name="corner_radius_label">استدارة الحواف</string>
+    <string name="reset_theme">إعادة ضبط</string>
+
+    <string name="preview_title">معاينة حية للمكونات</string>
+    <string name="preview_subtitle">تفاعل مع الأزرار والبطاقات بالثيم المخصص</string>
+    <string name="contrast_audit_title">فحص التباين وسهولة القراءة (WCAG)</string>
+
+    <string name="library_title">مكتبة الثيمات والتصدير</string>
+    <string name="save_current_theme">حفظ الثيم الحالي</string>
+    <string name="export_code_title">تصدير ألوان الثيم</string>
+    <string name="copy_code">نسخ الكود</string>
+    <string name="share_code">مشاركة</string>
+    <string name="copied_feedback">تم نسخ الكود إلى الحافظة</string>
+</resources>

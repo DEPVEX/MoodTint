@@ -1,0 +1,6 @@
+{
+  "name": "استوديو الألوان",
+  "description": "تطبيق تصميم ثيمات مخصصة لنظام أندرويد مع دعم كامل للوضع الداكن والتحكم الدقيق في جميع الألوان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
